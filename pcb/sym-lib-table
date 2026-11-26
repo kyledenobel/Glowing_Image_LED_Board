@@ -8,4 +8,5 @@
   (lib (name "MIC1557YM5_TR")(type "KiCad")(uri "${KIPRJMOD}/parts/MIC1557YM5_TR/2026-11-15_02-37-41.kicad_sym")(options "")(descr ""))
   (lib (name "LM358DGKR")(type "KiCad")(uri "${KIPRJMOD}/parts/LM358DGKR/LM358DGKR.kicad_sym")(options "")(descr ""))
   (lib (name "PTD904_1015K_B103")(type "KiCad")(uri "${KIPRJMOD}/parts/PTD904_1015K_B103/2026-11-16_04-16-12.kicad_sym")(options "")(descr ""))
+  (lib (name "SLW-129956-4A-RA-N-D")(type "KiCad")(uri "${KIPRJMOD}/parts/SLW_129956_4A_RA_N_D/SLW-129956-4A-RA-N-D.kicad_sym")(options "")(descr ""))
 )

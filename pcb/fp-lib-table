@@ -8,4 +8,5 @@
   (lib (name "MIC1557YM5_TR")(type "KiCad")(uri "${KIPRJMOD}/parts/MIC1557YM5_TR/footprints.pretty")(options "")(descr ""))
   (lib (name "LM358DGKR")(type "KiCad")(uri "${KIPRJMOD}/parts/LM358DGKR/footprints.pretty")(options "")(descr ""))
   (lib (name "PTD904_1015K_B103")(type "KiCad")(uri "${KIPRJMOD}/parts/PTD904_1015K_B103/footprints.pretty")(options "")(descr ""))
+  (lib (name "SLW_129956_4A_RA_N_D")(type "KiCad")(uri "${KIPRJMOD}/parts/SLW_129956_4A_RA_N_D")(options "")(descr ""))
 )

@@ -794,7 +794,7 @@
 	)
 	(text "For:\nC = 14.42 nF & R = 50k Ohms\nfrequency of triangle wave = 1 kHz\nValues were adjusted BC less money"
 		(exclude_from_sim no)
-		(at 124.46 20.32 0)
+		(at 74.93 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -803,26 +803,46 @@
 		(uuid "51fffc30-aebe-4f1b-a176-5c1337973eac")
 	)
 	(junction
-		(at 99.06 27.94)
+		(at 49.53 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "507ceea9-d117-4b34-aefb-29b4b0ee2de4")
 	)
 	(junction
-		(at 154.94 27.94)
+		(at 105.41 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "afc20f91-e16b-48e2-9de6-d90241c832ff")
 	)
 	(junction
-		(at 160.02 49.53)
+		(at 110.49 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2f7e1c3-0582-4cf5-8878-39ebf43a5344")
 	)
 	(wire
 		(pts
-			(xy 96.52 53.34) (xy 99.06 53.34)
+			(xy 213.36 50.8) (xy 228.6 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "005d2395-1375-4e87-bb15-5095a4623ef3")
+	)
+	(wire
+		(pts
+			(xy 228.6 50.8) (xy 228.6 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29344d5d-875f-4871-8e7d-8427a7976953")
+	)
+	(wire
+		(pts
+			(xy 46.99 104.14) (xy 49.53 104.14)
 		)
 		(stroke
 			(width 0)
@@ -832,7 +852,17 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 27.94) (xy 99.06 44.45)
+			(xy 213.36 88.9) (xy 241.3 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "466a5235-7092-4e11-8b9b-d78f0ee10051")
+	)
+	(wire
+		(pts
+			(xy 49.53 78.74) (xy 49.53 95.25)
 		)
 		(stroke
 			(width 0)
@@ -842,7 +872,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 49.53) (xy 154.94 49.53)
+			(xy 110.49 100.33) (xy 105.41 100.33)
 		)
 		(stroke
 			(width 0)
@@ -852,7 +882,17 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 36.83) (xy 154.94 27.94)
+			(xy 228.6 95.25) (xy 241.3 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5261299b-76e1-472e-ba56-6c7860033bbf")
+	)
+	(wire
+		(pts
+			(xy 105.41 87.63) (xy 105.41 78.74)
 		)
 		(stroke
 			(width 0)
@@ -862,7 +902,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 27.94) (xy 99.06 27.94)
+			(xy 38.1 78.74) (xy 49.53 78.74)
 		)
 		(stroke
 			(width 0)
@@ -872,7 +912,17 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 46.99) (xy 99.06 46.99)
+			(xy 228.6 82.55) (xy 241.3 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77aae0a0-2173-4b7b-b309-a0ddb716b009")
+	)
+	(wire
+		(pts
+			(xy 40.64 97.79) (xy 49.53 97.79)
 		)
 		(stroke
 			(width 0)
@@ -882,7 +932,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 49.53) (xy 160.02 49.53)
+			(xy 114.3 100.33) (xy 110.49 100.33)
 		)
 		(stroke
 			(width 0)
@@ -892,7 +942,27 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 30.48) (xy 87.63 27.94)
+			(xy 165.1 127) (xy 177.8 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98d82522-d639-46d2-a00d-6623a2fa2ce8")
+	)
+	(wire
+		(pts
+			(xy 213.36 127) (xy 228.6 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aba69a2c-ec22-45e3-b2cb-11f97bd81714")
+	)
+	(wire
+		(pts
+			(xy 38.1 81.28) (xy 38.1 78.74)
 		)
 		(stroke
 			(width 0)
@@ -902,7 +972,17 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 44.45) (xy 154.94 46.99)
+			(xy 165.1 50.8) (xy 177.8 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be0b2dfb-b3bf-4a91-8d24-586a9fb58ffc")
+	)
+	(wire
+		(pts
+			(xy 105.41 95.25) (xy 105.41 97.79)
 		)
 		(stroke
 			(width 0)
@@ -912,7 +992,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 27.94) (xy 99.06 27.94)
+			(xy 105.41 78.74) (xy 49.53 78.74)
 		)
 		(stroke
 			(width 0)
@@ -922,7 +1002,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 53.34) (xy 99.06 49.53)
+			(xy 49.53 104.14) (xy 49.53 100.33)
 		)
 		(stroke
 			(width 0)
@@ -932,7 +1012,17 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 27.94) (xy 158.75 27.94)
+			(xy 228.6 127) (xy 228.6 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3d68dfe-8994-44e0-ab3a-cee3430cefd4")
+	)
+	(wire
+		(pts
+			(xy 105.41 78.74) (xy 109.22 78.74)
 		)
 		(stroke
 			(width 0)
@@ -940,8 +1030,38 @@
 		)
 		(uuid "f6b7201e-6903-4bcd-aee8-3de338e34bc1")
 	)
+	(wire
+		(pts
+			(xy 165.1 88.9) (xy 177.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f70d6390-b4ee-4f23-accf-2ce42d785a0b")
+	)
 	(label "Triangle Wave"
-		(at 158.75 27.94 0)
+		(at 165.1 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6159da7c-4538-4897-8d59-836bfc981439")
+	)
+	(label "Triangle Wave"
+		(at 165.1 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ae804325-e4f5-403b-a157-7755c95611ed")
+	)
+	(label "Triangle Wave"
+		(at 109.22 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -950,9 +1070,19 @@
 		)
 		(uuid "cd76c3fc-c7ff-42c3-81a5-0012774fd06a")
 	)
+	(label "Triangle Wave"
+		(at 165.1 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "daef094a-7dc5-4677-85c0-779c769625ee")
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 90.17 46.99 0)
+		(at 40.64 97.79 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -960,7 +1090,7 @@
 		(dnp no)
 		(uuid "3139b783-4faa-4d6f-8915-b6e7c8783459")
 		(property "Reference" "#PWR025"
-			(at 90.17 53.34 0)
+			(at 40.64 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -969,7 +1099,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 90.17 50.8 0)
+			(at 40.64 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -977,7 +1107,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 46.99 0)
+			(at 40.64 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -986,7 +1116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 46.99 0)
+			(at 40.64 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -995,7 +1125,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 90.17 46.99 0)
+			(at 40.64 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1017,7 +1147,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 96.52 53.34 0)
+		(at 46.99 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1025,7 +1155,7 @@
 		(dnp no)
 		(uuid "5850c7f3-275f-4b0e-9c53-22baeceeb106")
 		(property "Reference" "#PWR020"
-			(at 96.52 57.15 0)
+			(at 46.99 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1034,7 +1164,7 @@
 			)
 		)
 		(property "Value" "15V"
-			(at 96.52 49.53 0)
+			(at 46.99 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1042,7 +1172,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 53.34 0)
+			(at 46.99 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1051,7 +1181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 53.34 0)
+			(at 46.99 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1060,7 +1190,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 96.52 53.34 0)
+			(at 46.99 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1082,7 +1212,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 163.83 49.53 0)
+		(at 114.3 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1090,7 +1220,7 @@
 		(dnp no)
 		(uuid "68646464-8088-4ca2-9c6c-8bab8247d6c9")
 		(property "Reference" "#PWR017"
-			(at 163.83 53.34 0)
+			(at 114.3 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1099,7 +1229,7 @@
 			)
 		)
 		(property "Value" "15V"
-			(at 163.83 45.72 0)
+			(at 114.3 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1107,7 +1237,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 49.53 0)
+			(at 114.3 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1116,7 +1246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 49.53 0)
+			(at 114.3 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1125,7 +1255,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 163.83 49.53 0)
+			(at 114.3 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1147,7 +1277,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 154.94 40.64 180)
+		(at 105.41 91.44 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1156,7 +1286,7 @@
 		(fields_autoplaced yes)
 		(uuid "7d8f712d-1968-46d2-8cdd-d469fe51fab3")
 		(property "Reference" "R11"
-			(at 157.48 39.3699 0)
+			(at 107.95 90.1699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1165,7 +1295,7 @@
 			)
 		)
 		(property "Value" "49.9k"
-			(at 157.48 41.9099 0)
+			(at 107.95 92.7099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1174,7 +1304,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 156.718 40.64 90)
+			(at 107.188 91.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1183,7 +1313,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RN10B4992CT5-25/29161391"
-			(at 154.94 40.64 0)
+			(at 105.41 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1192,7 +1322,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 154.94 40.64 0)
+			(at 105.41 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1217,7 +1347,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 87.63 38.1 0)
+		(at 38.1 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1225,7 +1355,7 @@
 		(dnp no)
 		(uuid "9afb1b33-140e-46c6-9f43-e23c5d232858")
 		(property "Reference" "#PWR026"
-			(at 87.63 44.45 0)
+			(at 38.1 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1234,7 +1364,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 87.63 41.91 0)
+			(at 38.1 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1242,7 +1372,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 38.1 0)
+			(at 38.1 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1251,7 +1381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 38.1 0)
+			(at 38.1 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1260,7 +1390,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 87.63 38.1 0)
+			(at 38.1 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1282,7 +1412,7 @@
 	)
 	(symbol
 		(lib_id "MIC1557YM5_TR:MIC1557YM5-TR")
-		(at 99.06 44.45 0)
+		(at 49.53 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1291,7 +1421,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ffd52b6-b603-44d2-9ef9-a24dcb49e5e1")
 		(property "Reference" "U2"
-			(at 127 34.29 0)
+			(at 77.47 85.09 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1299,7 +1429,7 @@
 			)
 		)
 		(property "Value" "MIC1557YM5-TR"
-			(at 127 36.83 0)
+			(at 77.47 87.63 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1307,7 +1437,7 @@
 			)
 		)
 		(property "Footprint" "MIC1557YM5_TR:SOT-23-5_M5_MCH"
-			(at 99.06 44.45 0)
+			(at 49.53 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1317,7 +1447,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/microchip-technology/mic1557ym5-tr/771524"
-			(at 99.06 44.45 0)
+			(at 49.53 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1327,7 +1457,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 99.06 44.45 0)
+			(at 49.53 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1361,7 +1491,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 87.63 34.29 180)
+		(at 38.1 85.09 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1369,7 +1499,7 @@
 		(dnp no)
 		(uuid "bc506df3-e33a-4dde-b6b9-b3430cb5f940")
 		(property "Reference" "C5"
-			(at 77.47 33.02 0)
+			(at 27.94 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1378,7 +1508,7 @@
 			)
 		)
 		(property "Value" "0.012u"
-			(at 77.47 35.56 0)
+			(at 27.94 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1387,7 +1517,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 86.6648 30.48 0)
+			(at 37.1348 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1396,7 +1526,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC21X7R123K50NT/25672190"
-			(at 87.63 34.29 0)
+			(at 38.1 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1405,7 +1535,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 87.63 34.29 0)
+			(at 38.1 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1430,7 +1560,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 160.02 53.34 180)
+		(at 110.49 104.14 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1438,7 +1568,7 @@
 		(dnp no)
 		(uuid "ca0a426f-f3d6-4b14-827c-85df5a3f7614")
 		(property "Reference" "C6"
-			(at 153.67 52.07 0)
+			(at 104.14 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1447,7 +1577,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 153.67 54.61 0)
+			(at 104.14 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1456,7 +1586,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 159.0548 49.53 0)
+			(at 109.5248 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1465,7 +1595,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/885012207078/5453527"
-			(at 160.02 53.34 0)
+			(at 110.49 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1474,7 +1604,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 160.02 53.34 0)
+			(at 110.49 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1499,7 +1629,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 57.15 0)
+		(at 110.49 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1507,7 +1637,7 @@
 		(dnp no)
 		(uuid "ff40b7ff-4bee-43a8-b506-50d2073c68a2")
 		(property "Reference" "#PWR027"
-			(at 160.02 63.5 0)
+			(at 110.49 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1516,7 +1646,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 60.96 0)
+			(at 110.49 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1524,7 +1654,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 57.15 0)
+			(at 110.49 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1533,7 +1663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 57.15 0)
+			(at 110.49 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1542,7 +1672,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 57.15 0)
+			(at 110.49 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1563,7 +1693,69 @@
 		)
 	)
 	(sheet
-		(at 26.67 27.94)
+		(at 177.8 114.3)
+		(size 35.56 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "262f2dc8-9cf6-489d-bcd3-79f874545488")
+		(property "Sheetname" "Blue LED Control"
+			(at 177.8 113.5884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "blue_led_control.kicad_sch"
+			(at 177.8 140.2846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Blue Control" input
+			(at 213.36 127 0)
+			(uuid "1d2cca90-b61e-4012-aa3a-98aa8db33284")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Triangle Wave" input
+			(at 177.8 127 180)
+			(uuid "ce6fc63c-d8f4-4e40-8ede-76939ab7cfaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 58.42 142.24)
 		(size 33.02 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1579,7 +1771,7 @@
 		)
 		(uuid "3e332d87-95a5-40c4-9377-e2039b53d404")
 		(property "Sheetname" "Power Input"
-			(at 26.67 27.2284 0)
+			(at 58.42 141.5284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1588,7 +1780,7 @@
 			)
 		)
 		(property "Sheetfile" "power_input.kicad_sch"
-			(at 26.67 61.5446 0)
+			(at 58.42 175.8446 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1597,7 +1789,7 @@
 			)
 		)
 		(property "Field2" ""
-			(at 26.67 27.94 0)
+			(at 58.42 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1613,8 +1805,70 @@
 		)
 	)
 	(sheet
-		(at 29.21 106.68)
-		(size 36.83 25.4)
+		(at 177.8 76.2)
+		(size 35.56 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "43453bf9-83ce-4684-b39a-1afbf5e00ea7")
+		(property "Sheetname" "Green LED Control"
+			(at 177.8 75.4884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "green_led_control.kicad_sch"
+			(at 177.8 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Green Control" input
+			(at 213.36 88.9 0)
+			(uuid "994deb56-fcc6-4b85-a5df-ac17d79752d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Triangle Wave" input
+			(at 177.8 88.9 180)
+			(uuid "d438731d-5182-4e46-921b-74a50322c631")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 38.1)
+		(size 35.56 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1628,8 +1882,8 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "b8f1e642-1b46-440f-adbf-ebdc81626633")
-		(property "Sheetname" "LED Control"
-			(at 29.21 105.9684 0)
+		(property "Sheetname" "Red LED Control"
+			(at 177.8 37.3884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1638,12 +1892,32 @@
 			)
 		)
 		(property "Sheetfile" "led_control.kicad_sch"
-			(at 29.21 132.6646 0)
+			(at 177.8 64.0846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "Red Control" input
+			(at 213.36 50.8 0)
+			(uuid "47fb2311-b2fc-4d99-bcab-22c2a6d8f4ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Triangle Wave" input
+			(at 177.8 50.8 180)
+			(uuid "a4202dff-0752-435e-8323-a06c03aae5ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -1655,8 +1929,8 @@
 		)
 	)
 	(sheet
-		(at 251.46 83.82)
-		(size 20.32 22.86)
+		(at 241.3 76.2)
+		(size 20.32 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1671,7 +1945,7 @@
 		)
 		(uuid "ddc283c9-b9a7-4ead-af8b-f11afdc0ed7f")
 		(property "Sheetname" "LEDs and MOSFETs"
-			(at 251.46 83.1084 0)
+			(at 241.3 75.4884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1680,7 +1954,7 @@
 			)
 		)
 		(property "Sheetfile" "leds_and_mosfets.kicad_sch"
-			(at 251.46 107.2646 0)
+			(at 241.3 102.1846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1689,7 +1963,7 @@
 			)
 		)
 		(pin "Blue Control" input
-			(at 251.46 88.9 180)
+			(at 241.3 95.25 180)
 			(uuid "57c529ec-2dec-4fc1-94fd-ffe5c8fcd20f")
 			(effects
 				(font
@@ -1699,7 +1973,7 @@
 			)
 		)
 		(pin "Green Control" input
-			(at 251.46 95.25 180)
+			(at 241.3 88.9 180)
 			(uuid "dae7060e-14d8-4c88-ba04-4b55389a226d")
 			(effects
 				(font
@@ -1709,7 +1983,7 @@
 			)
 		)
 		(pin "RED Control" input
-			(at 251.46 101.6 180)
+			(at 241.3 82.55 180)
 			(uuid "cdd33d82-573b-4e92-a4fd-d7cd99de22bc")
 			(effects
 				(font

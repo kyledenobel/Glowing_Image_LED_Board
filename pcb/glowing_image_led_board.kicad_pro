@@ -624,7 +624,15 @@
     ],
     [
       "b8f1e642-1b46-440f-adbf-ebdc81626633",
-      "LED Control"
+      "Red LED Control"
+    ],
+    [
+      "262f2dc8-9cf6-489d-bcd3-79f874545488",
+      "Blue LED Control"
+    ],
+    [
+      "43453bf9-83ce-4684-b39a-1afbf5e00ea7",
+      "Green LED Control"
     ]
   ],
   "text_variables": {}
