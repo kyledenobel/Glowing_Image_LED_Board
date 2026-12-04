@@ -2210,16 +2210,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SLW-129956-4A-RA-N-D_Same_Sky.pdf"
+			(property "Description" "12.9 x 9 x 5.6 mm, 4 mm Raised Slide Actuator, Right Angle, Through Hole, Slide Switch"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2229,7 +2220,7 @@
 					(hide yes)
 				)
 			)
-			(property "DESCRIPTION" "12.9 x 9 x 5.6 mm, 4 mm Raised Slide Actuator, Right Angle, Through Hole, Slide Switch"
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SLW-129956-4A-RA-N-D_Same_Sky.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2789,6 +2780,26 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8832678-bcba-4eea-b750-d81770a44347")
+	)
+	(no_connect
+		(at 91.44 99.06)
+		(uuid "1e009b2f-6c0d-4387-91fb-49b17e239479")
+	)
+	(no_connect
+		(at 91.44 101.6)
+		(uuid "2bc59779-d697-4480-b15e-691f390dd456")
+	)
+	(no_connect
+		(at 91.44 86.36)
+		(uuid "496f85e7-cfac-4bd5-bd70-2e0c60f06d38")
+	)
+	(no_connect
+		(at 91.44 96.52)
+		(uuid "c2e540c0-03f7-4d76-a28f-d01e01b965d8")
+	)
+	(no_connect
+		(at 91.44 93.98)
+		(uuid "ef7a68eb-a1b8-4d01-b3cf-11e323b70cc7")
 	)
 	(wire
 		(pts

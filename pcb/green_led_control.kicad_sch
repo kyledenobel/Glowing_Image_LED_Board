@@ -2781,6 +2781,26 @@
 		(color 0 0 0 0)
 		(uuid "f3905223-1ebc-4e90-a32b-3c457606c79d")
 	)
+	(no_connect
+		(at 91.44 99.06)
+		(uuid "2acff401-9946-42d4-8dbc-2f7245ace147")
+	)
+	(no_connect
+		(at 91.44 86.36)
+		(uuid "472607fe-6606-4c67-93be-dba6b2071336")
+	)
+	(no_connect
+		(at 91.44 96.52)
+		(uuid "c7a0dfdd-55dd-4d6e-9c77-8c180174b2e8")
+	)
+	(no_connect
+		(at 91.44 93.98)
+		(uuid "ca51a182-dc78-44eb-a26a-d59da177ca8f")
+	)
+	(no_connect
+		(at 91.44 101.6)
+		(uuid "d3e03297-758e-41f7-b436-66728d0feaad")
+	)
 	(wire
 		(pts
 			(xy 87.63 154.94) (xy 102.87 154.94)
