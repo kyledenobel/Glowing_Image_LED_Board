@@ -2752,7 +2752,17 @@
 		)
 		(uuid "ff77702a-86bc-4f0d-ae28-e5d8f2fcf925")
 	)
-	(label "Vusb"
+	(label "power after switch"
+		(at 138.43 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a2101b2-6071-4905-a23f-94175c5a424c")
+	)
+	(label "USB in"
 		(at 49.53 77.47 180)
 		(effects
 			(font
@@ -2760,7 +2770,17 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "af2f3cbf-c455-427c-b755-922eace21bf5")
+		(uuid "42046331-0ee7-4bee-8cf4-69eddf5dc7e8")
+	)
+	(label "USB in"
+		(at 104.14 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2e2740f-2dc9-43e2-b8dd-efec425c98c7")
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
