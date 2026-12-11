@@ -1785,16 +1785,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 101.6) (xy 175.26 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "258b6256-8d1d-454f-8963-b1f0204e6122")
-	)
-	(wire
-		(pts
 			(xy 68.58 128.27) (xy 68.58 133.35)
 		)
 		(stroke
@@ -1812,6 +1802,16 @@
 			(type default)
 		)
 		(uuid "2d1569d4-44f1-4f6f-a043-05f8f8c52c8f")
+	)
+	(wire
+		(pts
+			(xy 80.01 101.6) (xy 80.01 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e2b24b6-e569-4ff6-9f4f-08c19f6e0f2f")
 	)
 	(wire
 		(pts
@@ -1975,6 +1975,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 101.6) (xy 175.26 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ebd2cd7-9da2-4419-a84a-5957d9eef90b")
+	)
+	(wire
+		(pts
 			(xy 124.46 142.24) (xy 124.46 143.51)
 		)
 		(stroke
@@ -2115,6 +2125,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 110.49) (xy 220.98 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bec18300-91ca-4fba-892d-b5b22a7a1be1")
+	)
+	(wire
+		(pts
 			(xy 147.32 62.23) (xy 175.26 62.23)
 		)
 		(stroke
@@ -2165,6 +2185,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 110.49) (xy 220.98 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce7e038f-9d55-42a8-befb-b3155b83fac7")
+	)
+	(wire
+		(pts
 			(xy 193.04 54.61) (xy 200.66 54.61)
 		)
 		(stroke
@@ -2182,6 +2212,16 @@
 			(type default)
 		)
 		(uuid "d7509970-646a-4cd4-a03f-0d42ff380443")
+	)
+	(wire
+		(pts
+			(xy 147.32 101.6) (xy 149.86 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7965302-68f5-429b-8e62-d2c4dccdeab2")
 	)
 	(wire
 		(pts
@@ -2314,7 +2354,7 @@
 		(uuid "4b9b0732-05ee-45cc-867d-56e5dbd11577")
 	)
 	(label "Red LEDs"
-		(at 80.01 101.6 180)
+		(at 170.18 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2786,6 +2826,83 @@
 			(project "glowing_image_led_board"
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/ddc283c9-b9a7-4ead-af8b-f11afdc0ed7f"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 149.86 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "37895c4f-ad0b-4b42-bb83-23fb503523fe")
+		(property "Reference" "#PWR064"
+			(at 149.86 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15V"
+			(at 149.86 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6969f98-642a-4d98-ba64-88739d2bc28c")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/ddc283c9-b9a7-4ead-af8b-f11afdc0ed7f"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -3462,83 +3579,6 @@
 			(project "glowing_image_led_board"
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/ddc283c9-b9a7-4ead-af8b-f11afdc0ed7f"
 					(reference "LED10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 220.98 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9e2791cf-cf0c-4d5a-bc1e-46a1a10c671c")
-		(property "Reference" "#PWR013"
-			(at 220.98 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "15V"
-			(at 220.98 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 220.98 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a59f512-5d7e-4483-b244-6c0abb551068")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/ddc283c9-b9a7-4ead-af8b-f11afdc0ed7f"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
