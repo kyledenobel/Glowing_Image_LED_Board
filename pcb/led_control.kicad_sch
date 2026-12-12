@@ -2817,10 +2817,10 @@
 		(uuid "100cdec2-07d1-4f9f-b127-842e554480d9")
 	)
 	(junction
-		(at 231.14 55.88)
+		(at 237.49 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2d546cf4-16cf-4c25-8762-9f1d8e08b0ba")
+		(uuid "1d9232e8-e17f-4328-a1b9-d42042802dd5")
 	)
 	(junction
 		(at 62.23 46.99)
@@ -2841,12 +2841,6 @@
 		(uuid "7370e114-2891-4154-8525-0adf6602bb79")
 	)
 	(junction
-		(at 231.14 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "78c1e101-f577-4bfc-940c-7cde0a493789")
-	)
-	(junction
 		(at 156.21 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2863,6 +2857,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a8bc212-e4b9-4846-815c-55fdbce94471")
+	)
+	(junction
+		(at 237.49 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b72ec70e-bb50-4d05-a83d-3c86e088b2dc")
 	)
 	(junction
 		(at 124.46 73.66)
@@ -2956,6 +2956,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 59.69) (xy 237.49 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05883cff-2f36-4fbc-968a-633623465036")
+	)
+	(wire
+		(pts
 			(xy 132.08 54.61) (xy 132.08 73.66)
 		)
 		(stroke
@@ -2996,16 +3006,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 38.1) (xy 231.14 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "104d7631-9265-40b9-9e7b-476bd6bfe969")
-	)
-	(wire
-		(pts
 			(xy 45.72 73.66) (xy 50.8 73.66)
 		)
 		(stroke
@@ -3033,16 +3033,6 @@
 			(type default)
 		)
 		(uuid "217292fe-42a9-4d37-aaf9-70acac199bbb")
-	)
-	(wire
-		(pts
-			(xy 224.79 55.88) (xy 231.14 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23902a00-df4f-42df-9c91-4157aac55c42")
 	)
 	(wire
 		(pts
@@ -3106,16 +3096,6 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 55.88) (xy 231.14 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3605bfee-d5ef-4e9a-9a2a-71a286a13250")
-	)
-	(wire
-		(pts
 			(xy 132.08 38.1) (xy 132.08 54.61)
 		)
 		(stroke
@@ -3133,6 +3113,16 @@
 			(type default)
 		)
 		(uuid "3c6d02d8-b34e-4dcb-b624-5f72a7d19c3e")
+	)
+	(wire
+		(pts
+			(xy 237.49 41.91) (xy 237.49 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f443391-417f-497d-b0ca-935ae95f8531")
 	)
 	(wire
 		(pts
@@ -3156,6 +3146,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 40.64) (xy 237.49 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4401887d-4cca-455c-b115-4b0c7fc1c6d8")
+	)
+	(wire
+		(pts
 			(xy 54.61 153.67) (xy 55.88 153.67)
 		)
 		(stroke
@@ -3163,6 +3163,16 @@
 			(type default)
 		)
 		(uuid "475d07d9-d012-42c9-af1c-5c6498bf4c02")
+	)
+	(wire
+		(pts
+			(xy 237.49 58.42) (xy 237.49 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d1ac2c8-2888-44aa-909f-d096baf4404a")
 	)
 	(wire
 		(pts
@@ -3203,16 +3213,6 @@
 			(type default)
 		)
 		(uuid "597a1786-aaa4-4002-b4d2-0e21d400e283")
-	)
-	(wire
-		(pts
-			(xy 231.14 36.83) (xy 231.14 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5eb5fb36-85dc-4837-a19b-ff39e59a7d85")
 	)
 	(wire
 		(pts
@@ -3286,6 +3286,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 54.61) (xy 232.41 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68d930bc-bde2-481b-b5f0-2cad4df41188")
+	)
+	(wire
+		(pts
 			(xy 69.85 142.24) (xy 69.85 146.05)
 		)
 		(stroke
@@ -3336,16 +3346,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 50.8) (xy 224.79 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85cb4066-2e19-4831-9d78-3e22ed3d3494")
-	)
-	(wire
-		(pts
 			(xy 114.3 77.47) (xy 116.84 77.47)
 		)
 		(stroke
@@ -3356,6 +3356,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 41.91) (xy 237.49 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b5356d8-e071-4008-921b-d50cc65a3846")
+	)
+	(wire
+		(pts
 			(xy 50.8 73.66) (xy 55.88 73.66)
 		)
 		(stroke
@@ -3363,16 +3373,6 @@
 			(type default)
 		)
 		(uuid "8bbf71a0-d81e-4f8f-a0cd-01cecd529914")
-	)
-	(wire
-		(pts
-			(xy 231.14 54.61) (xy 231.14 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8db7c7dc-5a83-4404-84f0-f22ce7b45a73")
 	)
 	(wire
 		(pts
@@ -3536,13 +3536,13 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 43.18) (xy 224.79 38.1)
+			(xy 237.49 59.69) (xy 237.49 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b58392c9-a219-46fb-8ace-5e83156cd25e")
+		(uuid "b25cad60-8d91-4a81-a6f7-38e231f9da35")
 	)
 	(wire
 		(pts
@@ -3573,16 +3573,6 @@
 			(type default)
 		)
 		(uuid "bbb1bae1-e825-4f6f-b72d-361cddc1dc98")
-	)
-	(wire
-		(pts
-			(xy 231.14 38.1) (xy 231.14 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c036b26d-39d8-4dad-bebb-b777d10fd5e2")
 	)
 	(wire
 		(pts
@@ -3723,6 +3713,16 @@
 			(type default)
 		)
 		(uuid "f014ce2a-0523-4bc2-a26e-60c5f7e40843")
+	)
+	(wire
+		(pts
+			(xy 232.41 46.99) (xy 232.41 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0dfcb70-5e79-4134-b9c4-8308f735bf31")
 	)
 	(wire
 		(pts
@@ -4142,83 +4142,6 @@
 			(project "glowing_image_led_board"
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
 					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 231.14 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "144187eb-1a9b-4e08-bb22-0e458e9d9c44")
-		(property "Reference" "#PWR033"
-			(at 231.14 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 231.14 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.14 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "11d9c336-47cf-4420-8fe4-1b4eab711227")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
-					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -5102,6 +5025,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Amplifier_Operational:LM358")
+		(at 119.38 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c34c883-6da9-4c95-85a4-5f473eeaa4d9")
+		(property "Reference" "U3"
+			(at 120.65 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM358"
+			(at 120.65 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LM358DGKR:DGK8_TEX"
+			(at 119.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
+			(at 119.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 119.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "49fe6e43-7c4f-4973-aa54-c4dab1b9f29a")
+		)
+		(pin "5"
+			(uuid "8094d972-5ceb-45d4-9fb9-db46c348c8bb")
+		)
+		(pin "2"
+			(uuid "982c38d0-f162-4d8b-801f-ec31a10e1a7e")
+		)
+		(pin "6"
+			(uuid "444a2e08-29e1-4479-99d3-90358a3c399f")
+		)
+		(pin "1"
+			(uuid "d9e6d32b-cdaa-4d14-92cd-1caf6ca9b700")
+		)
+		(pin "8"
+			(uuid "f2ff6436-470e-467d-8fa2-31c35dc9bbf3")
+		)
+		(pin "7"
+			(uuid "5fde99d5-b183-44d3-8dcb-fd3abe771e42")
+		)
+		(pin "4"
+			(uuid "76043d1c-48bb-457d-b7bf-8e2a34e48066")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 156.21 73.66 0)
 		(unit 1)
@@ -5180,84 +5200,6 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 231.14 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "80a69d91-2ddc-4a52-8150-d3506b51a56e")
-		(property "Reference" "#PWR032"
-			(at 231.14 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "15V"
-			(at 231.14 31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 231.14 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ee23355f-3b0f-440c-944d-343b6c473754")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
 		(at 156.21 35.56 0)
 		(unit 1)
 		(body_style 1)
@@ -5329,103 +5271,6 @@
 			(project "glowing_image_led_board"
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:LM358")
-		(at 119.38 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "900dfa8b-0db1-4409-9bdd-2213803b5d90")
-		(property "Reference" "U4"
-			(at 120.65 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM358"
-			(at 120.65 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LM358DGKR:DGK8_TEX"
-			(at 119.38 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
-			(at 119.38 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
-			(at 119.38 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "766fc332-a812-44f5-85ed-cc713f5c8fb8")
-		)
-		(pin "5"
-			(uuid "8094d972-5ceb-45d4-9fb9-db46c348c8bb")
-		)
-		(pin "2"
-			(uuid "7ed62df1-8a36-41d7-96eb-07103ce56c1d")
-		)
-		(pin "6"
-			(uuid "444a2e08-29e1-4479-99d3-90358a3c399f")
-		)
-		(pin "1"
-			(uuid "3535af02-5cff-4f29-a6b9-4c848d834240")
-		)
-		(pin "8"
-			(uuid "f2ff6436-470e-467d-8fa2-31c35dc9bbf3")
-		)
-		(pin "7"
-			(uuid "5fde99d5-b183-44d3-8dcb-fd3abe771e42")
-		)
-		(pin "4"
-			(uuid "76043d1c-48bb-457d-b7bf-8e2a34e48066")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
-					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -5826,106 +5671,6 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:LM358")
-		(at 233.68 46.99 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c0ea78d5-5202-4adc-ae9e-b1aaf30caba2")
-		(property "Reference" "U4"
-			(at 232.41 45.7199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LM358"
-			(at 232.41 48.2599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LM358DGKR:DGK8_TEX"
-			(at 233.68 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
-			(at 233.68 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
-			(at 233.68 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "766fc332-a812-44f5-85ed-cc713f5c8fb9")
-		)
-		(pin "5"
-			(uuid "8094d972-5ceb-45d4-9fb9-db46c348c8bc")
-		)
-		(pin "2"
-			(uuid "7ed62df1-8a36-41d7-96eb-07103ce56c1e")
-		)
-		(pin "6"
-			(uuid "444a2e08-29e1-4479-99d3-90358a3c39a0")
-		)
-		(pin "1"
-			(uuid "3535af02-5cff-4f29-a6b9-4c848d834241")
-		)
-		(pin "8"
-			(uuid "f2ff6436-470e-467d-8fa2-31c35dc9bbf4")
-		)
-		(pin "7"
-			(uuid "5fde99d5-b183-44d3-8dcb-fd3abe771e43")
-		)
-		(pin "4"
-			(uuid "76043d1c-48bb-457d-b7bf-8e2a34e48067")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
-					(reference "U4")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:LM358")
 		(at 81.28 148.59 0)
 		(unit 2)
 		(body_style 1)
@@ -6022,6 +5767,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 237.49 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5c299fd-696c-40d6-b10a-5427cd9b3a16")
+		(property "Reference" "#PWR047"
+			(at 237.49 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 237.49 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e19b8d62-ea91-4fb3-bd47-91bdebac0d1e")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 48.26 45.72 0)
 		(unit 1)
@@ -6094,87 +5916,6 @@
 			(project "glowing_image_led_board"
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
 					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 224.79 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cfd56733-42f4-46b6-9ddc-ab46bd5fe041")
-		(property "Reference" "C19"
-			(at 217.17 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1u"
-			(at 217.17 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 225.7552 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/885012207078/5453527"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 224.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "721ca8ea-bbbf-4e93-bc60-9c2112bc4d26")
-		)
-		(pin "1"
-			(uuid "fe83ae5b-a295-491c-a85f-9b0a553c7ae8")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
-					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -6769,6 +6510,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Amplifier_Operational:LM358")
+		(at 240.03 50.8 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edd484ea-da75-4d14-820d-bd7ca1b1c02b")
+		(property "Reference" "U3"
+			(at 238.76 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM358"
+			(at 238.76 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LM358DGKR:DGK8_TEX"
+			(at 240.03 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
+			(at 240.03 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 240.03 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "766fc332-a812-44f5-85ed-cc713f5c8fb9")
+		)
+		(pin "5"
+			(uuid "8094d972-5ceb-45d4-9fb9-db46c348c8bc")
+		)
+		(pin "2"
+			(uuid "7ed62df1-8a36-41d7-96eb-07103ce56c1e")
+		)
+		(pin "6"
+			(uuid "444a2e08-29e1-4479-99d3-90358a3c39a0")
+		)
+		(pin "1"
+			(uuid "3535af02-5cff-4f29-a6b9-4c848d834241")
+		)
+		(pin "8"
+			(uuid "af47bcb2-c6c2-466d-af53-175349a77cae")
+		)
+		(pin "7"
+			(uuid "5fde99d5-b183-44d3-8dcb-fd3abe771e43")
+		)
+		(pin "4"
+			(uuid "4aa04d6f-8b3f-417c-b664-11c08d8428b7")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
+					(reference "U3")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 156.21 49.53 0)
 		(unit 1)
@@ -6925,6 +6766,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 232.41 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f96a1454-57fb-46aa-8790-778ed65c6cf7")
+		(property "Reference" "C20"
+			(at 224.79 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 224.79 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 233.3752 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/885012207078/5453527"
+			(at 232.41 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 232.41 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d1ba786d-376b-436d-a5a3-3dbe609d9618")
+		)
+		(pin "1"
+			(uuid "6bd7f678-b67d-4f69-acf3-5a1ee93fc14f")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 64.77 100.33 270)
 		(unit 1)
@@ -6998,6 +6920,84 @@
 			(project "glowing_image_led_board"
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 237.49 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fce670cb-59ce-410e-a0b0-f156051c794b")
+		(property "Reference" "#PWR046"
+			(at 237.49 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15V"
+			(at 237.49 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 237.49 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f685d01-a6d7-4559-8b72-8294670e8a78")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/b8f1e642-1b46-440f-adbf-ebdc81626633"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
