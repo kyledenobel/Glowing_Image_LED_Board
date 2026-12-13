@@ -4100,103 +4100,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM358")
-		(at 82.55 149.86 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b642fc6-0674-4a79-979d-7103ac34d274")
-		(property "Reference" "U4"
-			(at 87.63 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM358"
-			(at 87.63 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LM358DGKR:DGK8_TEX"
-			(at 82.55 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
-			(at 82.55 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
-			(at 82.55 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "766fc332-a812-44f5-85ed-cc713f5c8fba")
-		)
-		(pin "5"
-			(uuid "0c01f051-ddf7-4ca3-be8c-62498653d07d")
-		)
-		(pin "2"
-			(uuid "7ed62df1-8a36-41d7-96eb-07103ce56c1f")
-		)
-		(pin "6"
-			(uuid "0d975362-6a59-44bd-bd31-7f4ff214d90a")
-		)
-		(pin "1"
-			(uuid "3535af02-5cff-4f29-a6b9-4c848d834242")
-		)
-		(pin "8"
-			(uuid "f2ff6436-470e-467d-8fa2-31c35dc9bbf5")
-		)
-		(pin "7"
-			(uuid "1f3a5d15-23d4-4c6e-b702-c2de1b1cbad4")
-		)
-		(pin "4"
-			(uuid "76043d1c-48bb-457d-b7bf-8e2a34e48068")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
-					(reference "U4")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 66.04 69.85 180)
 		(unit 1)
@@ -4723,6 +4626,104 @@
 			(project "glowing_image_led_board"
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM358")
+		(at 119.38 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d2685f1-a533-4ad1-b618-ccbb61cd7da7")
+		(property "Reference" "U4"
+			(at 119.38 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM358"
+			(at 119.38 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LM358DGKR:DGK8_TEX"
+			(at 119.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
+			(at 119.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 119.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "2d4f4510-2afa-4773-a2af-200594325a40")
+		)
+		(pin "2"
+			(uuid "9f6908c1-e09d-4172-8a97-6d1c2cfbcfed")
+		)
+		(pin "4"
+			(uuid "4177e4d8-a801-42e5-94fc-d998f04a9e02")
+		)
+		(pin "8"
+			(uuid "8b7cd98c-2e92-4614-92e1-5a2274babf8e")
+		)
+		(pin "1"
+			(uuid "495a6e6e-636f-4a72-b0c5-54b8e91fb3b7")
+		)
+		(pin "5"
+			(uuid "3814bfea-41fe-496c-bd3d-770101381b96")
+		)
+		(pin "3"
+			(uuid "32a75653-c866-417d-a4d3-cef407f26028")
+		)
+		(pin "6"
+			(uuid "85f0623f-3982-4baf-86e7-55283a851ea9")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -6389,203 +6390,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM358")
-		(at 246.38 48.26 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf5046eb-a51f-4865-a7c8-aa3d5ec5130f")
-		(property "Reference" "U4"
-			(at 245.11 46.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LM358"
-			(at 245.11 49.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LM358DGKR:DGK8_TEX"
-			(at 246.38 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
-			(at 246.38 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
-			(at 246.38 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "766fc332-a812-44f5-85ed-cc713f5c8fb9")
-		)
-		(pin "5"
-			(uuid "8094d972-5ceb-45d4-9fb9-db46c348c8bc")
-		)
-		(pin "2"
-			(uuid "7ed62df1-8a36-41d7-96eb-07103ce56c1e")
-		)
-		(pin "6"
-			(uuid "444a2e08-29e1-4479-99d3-90358a3c39a0")
-		)
-		(pin "1"
-			(uuid "3535af02-5cff-4f29-a6b9-4c848d834241")
-		)
-		(pin "8"
-			(uuid "17bca4a4-2024-4ad9-af00-f5d4c05e2abb")
-		)
-		(pin "7"
-			(uuid "5fde99d5-b183-44d3-8dcb-fd3abe771e43")
-		)
-		(pin "4"
-			(uuid "64040952-5fe1-4c6a-abe3-205c9b9f6bdb")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
-					(reference "U4")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:LM358")
-		(at 119.38 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d62cce00-544a-4590-914e-6a8ef7aabfa1")
-		(property "Reference" "U4"
-			(at 120.65 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM358"
-			(at 120.65 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LM358DGKR:DGK8_TEX"
-			(at 119.38 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
-			(at 119.38 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
-			(at 119.38 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "340d25ce-4989-486a-9826-7cf0d76601da")
-		)
-		(pin "5"
-			(uuid "8094d972-5ceb-45d4-9fb9-db46c348c8bb")
-		)
-		(pin "2"
-			(uuid "dda1cd88-f581-4e90-a185-af7df5cad012")
-		)
-		(pin "6"
-			(uuid "444a2e08-29e1-4479-99d3-90358a3c399f")
-		)
-		(pin "1"
-			(uuid "23c4f486-56c2-4eb9-8065-e86312c3fe5f")
-		)
-		(pin "8"
-			(uuid "f2ff6436-470e-467d-8fa2-31c35dc9bbf3")
-		)
-		(pin "7"
-			(uuid "5fde99d5-b183-44d3-8dcb-fd3abe771e42")
-		)
-		(pin "4"
-			(uuid "76043d1c-48bb-457d-b7bf-8e2a34e48066")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Diode:1N4148W")
 		(at 146.05 44.45 180)
 		(unit 1)
@@ -6999,6 +6803,204 @@
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
 					(reference "R30")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM358")
+		(at 246.38 48.26 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f96c37f4-f6ec-4c11-a230-9c909685cef2")
+		(property "Reference" "U4"
+			(at 245.11 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM358"
+			(at 245.11 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LM358DGKR:DGK8_TEX"
+			(at 246.38 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
+			(at 246.38 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 246.38 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "2d4f4510-2afa-4773-a2af-200594325a40")
+		)
+		(pin "2"
+			(uuid "9f6908c1-e09d-4172-8a97-6d1c2cfbcfed")
+		)
+		(pin "4"
+			(uuid "4177e4d8-a801-42e5-94fc-d998f04a9e02")
+		)
+		(pin "8"
+			(uuid "8b7cd98c-2e92-4614-92e1-5a2274babf8e")
+		)
+		(pin "1"
+			(uuid "495a6e6e-636f-4a72-b0c5-54b8e91fb3b7")
+		)
+		(pin "5"
+			(uuid "3814bfea-41fe-496c-bd3d-770101381b96")
+		)
+		(pin "3"
+			(uuid "32a75653-c866-417d-a4d3-cef407f26028")
+		)
+		(pin "6"
+			(uuid "85f0623f-3982-4baf-86e7-55283a851ea9")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
+					(reference "U4")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM358")
+		(at 82.55 149.86 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9d6cb87-4967-499d-8e80-ed103c58b141")
+		(property "Reference" "U4"
+			(at 82.55 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM358"
+			(at 82.55 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LM358DGKR:DGK8_TEX"
+			(at 82.55 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
+			(at 82.55 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 82.55 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "2d4f4510-2afa-4773-a2af-200594325a40")
+		)
+		(pin "2"
+			(uuid "9f6908c1-e09d-4172-8a97-6d1c2cfbcfed")
+		)
+		(pin "4"
+			(uuid "4177e4d8-a801-42e5-94fc-d998f04a9e02")
+		)
+		(pin "8"
+			(uuid "8b7cd98c-2e92-4614-92e1-5a2274babf8e")
+		)
+		(pin "1"
+			(uuid "495a6e6e-636f-4a72-b0c5-54b8e91fb3b7")
+		)
+		(pin "5"
+			(uuid "3814bfea-41fe-496c-bd3d-770101381b96")
+		)
+		(pin "3"
+			(uuid "32a75653-c866-417d-a4d3-cef407f26028")
+		)
+		(pin "6"
+			(uuid "85f0623f-3982-4baf-86e7-55283a851ea9")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
+					(reference "U4")
+					(unit 2)
 				)
 			)
 		)
