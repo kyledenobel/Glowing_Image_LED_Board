@@ -2789,6 +2789,18 @@
 		)
 	)
 	(rectangle
+		(start 38.1 132.08)
+		(end 165.1 182.88)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9cc04554-067b-4eb3-9773-c52e26f32732")
+	)
+	(rectangle
 		(start 38.1 25.4)
 		(end 179.07 119.38)
 		(stroke
@@ -2800,15 +2812,40 @@
 		)
 		(uuid "dde184eb-8129-4692-8f22-3ac22add7223")
 	)
+	(rectangle
+		(start 228.6 29.845)
+		(end 254 67.945)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e2e889f0-194c-4b3b-9c81-8bb9420e3403")
+	)
+	(text "Voltage Divider to account for voltage limit of FET "
+		(exclude_from_sim no)
+		(at 137.16 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(italic yes)
+			)
+		)
+		(uuid "35f61d27-e6ac-4714-9756-e3e7b8a47f78")
+	)
 	(text "Op-Amp output = 15 or 0\nControl output = ~4.5 or 0"
 		(exclude_from_sim no)
-		(at 137.16 171.45 0)
+		(at 134.62 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "12110bc9-e6b1-401c-bf27-112f100177ec")
+		(uuid "76a3a1fc-6458-4b54-86a4-d5b69d109190")
 	)
 	(junction
 		(at 50.8 73.66)
@@ -6875,28 +6912,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "2d4f4510-2afa-4773-a2af-200594325a40")
+			(uuid "2d4f4510-2afa-4773-a2af-200594325a41")
 		)
 		(pin "2"
-			(uuid "9f6908c1-e09d-4172-8a97-6d1c2cfbcfed")
+			(uuid "9f6908c1-e09d-4172-8a97-6d1c2cfbcfee")
 		)
 		(pin "4"
-			(uuid "4177e4d8-a801-42e5-94fc-d998f04a9e02")
+			(uuid "4177e4d8-a801-42e5-94fc-d998f04a9e03")
 		)
 		(pin "8"
-			(uuid "8b7cd98c-2e92-4614-92e1-5a2274babf8e")
+			(uuid "8b7cd98c-2e92-4614-92e1-5a2274babf8f")
 		)
 		(pin "1"
-			(uuid "495a6e6e-636f-4a72-b0c5-54b8e91fb3b7")
+			(uuid "495a6e6e-636f-4a72-b0c5-54b8e91fb3b8")
 		)
 		(pin "5"
-			(uuid "3814bfea-41fe-496c-bd3d-770101381b96")
+			(uuid "3814bfea-41fe-496c-bd3d-770101381b97")
 		)
 		(pin "3"
-			(uuid "32a75653-c866-417d-a4d3-cef407f26028")
+			(uuid "32a75653-c866-417d-a4d3-cef407f26029")
 		)
 		(pin "6"
-			(uuid "85f0623f-3982-4baf-86e7-55283a851ea9")
+			(uuid "85f0623f-3982-4baf-86e7-55283a851eaa")
 		)
 		(instances
 			(project "glowing_image_led_board"
@@ -6973,28 +7010,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "2d4f4510-2afa-4773-a2af-200594325a40")
+			(uuid "2d4f4510-2afa-4773-a2af-200594325a42")
 		)
 		(pin "2"
-			(uuid "9f6908c1-e09d-4172-8a97-6d1c2cfbcfed")
+			(uuid "9f6908c1-e09d-4172-8a97-6d1c2cfbcfef")
 		)
 		(pin "4"
-			(uuid "4177e4d8-a801-42e5-94fc-d998f04a9e02")
+			(uuid "4177e4d8-a801-42e5-94fc-d998f04a9e04")
 		)
 		(pin "8"
-			(uuid "8b7cd98c-2e92-4614-92e1-5a2274babf8e")
+			(uuid "8b7cd98c-2e92-4614-92e1-5a2274babf90")
 		)
 		(pin "1"
-			(uuid "495a6e6e-636f-4a72-b0c5-54b8e91fb3b7")
+			(uuid "495a6e6e-636f-4a72-b0c5-54b8e91fb3b9")
 		)
 		(pin "5"
-			(uuid "3814bfea-41fe-496c-bd3d-770101381b96")
+			(uuid "3814bfea-41fe-496c-bd3d-770101381b98")
 		)
 		(pin "3"
-			(uuid "32a75653-c866-417d-a4d3-cef407f26028")
+			(uuid "32a75653-c866-417d-a4d3-cef407f2602a")
 		)
 		(pin "6"
-			(uuid "85f0623f-3982-4baf-86e7-55283a851ea9")
+			(uuid "85f0623f-3982-4baf-86e7-55283a851eab")
 		)
 		(instances
 			(project "glowing_image_led_board"

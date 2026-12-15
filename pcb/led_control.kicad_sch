@@ -2789,6 +2789,18 @@
 		)
 	)
 	(rectangle
+		(start 222.25 31.75)
+		(end 247.65 69.85)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1d88d407-cad4-4ac2-a8c7-4bb7a7b4a8fd")
+	)
+	(rectangle
 		(start 38.1 25.4)
 		(end 179.07 119.38)
 		(stroke
@@ -2800,15 +2812,64 @@
 		)
 		(uuid "7ed1a4fd-f8dc-4515-8ffe-046417883c21")
 	)
+	(rectangle
+		(start 38.1 132.08)
+		(end 165.1 182.88)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "99600937-606d-4901-8663-e7ed08a62adf")
+	)
+	(text "4-Gang Pot"
+		(exclude_from_sim no)
+		(at 101.6 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+		)
+		(uuid "0a2b1fdc-7a16-4507-a881-fbf1250ebb24")
+	)
 	(text "Op-Amp output = 15 or 0\nControl output = ~4.5 or 0"
 		(exclude_from_sim no)
-		(at 135.89 170.18 0)
+		(at 134.62 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "53ae0f63-5bf0-4426-a1ea-c35df1b11961")
+	)
+	(text "Voltage Divider to account for voltage limit of FET "
+		(exclude_from_sim no)
+		(at 137.16 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(italic yes)
+			)
+		)
+		(uuid "bd53517d-8bd8-4951-a564-6c80ec80a152")
+	)
+	(text "Control logic for RED LEDs."
+		(exclude_from_sim no)
+		(at 158.75 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(italic yes)
+			)
+		)
+		(uuid "caccdcfc-2225-4151-91ba-857fb2b25486")
 	)
 	(junction
 		(at 114.3 72.39)

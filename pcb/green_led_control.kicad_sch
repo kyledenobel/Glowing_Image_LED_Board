@@ -2789,6 +2789,18 @@
 		)
 	)
 	(rectangle
+		(start 38.1 132.08)
+		(end 165.1 182.88)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0dd75375-fc76-4d94-85b9-67ce5b791547")
+	)
+	(rectangle
 		(start 38.1 25.4)
 		(end 190.5 119.38)
 		(stroke
@@ -2800,15 +2812,40 @@
 		)
 		(uuid "1b2ea6e0-51a5-49db-8aae-4332e3b87d41")
 	)
+	(rectangle
+		(start 224.155 48.26)
+		(end 249.555 86.36)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "880fac32-3084-471b-879c-7dea9d4b06b7")
+	)
 	(text "Op-Amp output = 15 or 0\nControl output = ~4.5 or 0"
 		(exclude_from_sim no)
-		(at 134.62 176.53 0)
+		(at 134.62 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "c3d552e0-677d-4fec-a0a5-0dfefec720b3")
+		(uuid "869f879d-3f16-44b0-a553-1e51bb1c01c0")
+	)
+	(text "Voltage Divider to account for voltage limit of FET "
+		(exclude_from_sim no)
+		(at 137.16 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(italic yes)
+			)
+		)
+		(uuid "fd6f63a1-86e5-4514-920a-149bd37684d7")
 	)
 	(junction
 		(at 137.16 44.45)
@@ -2907,7 +2944,7 @@
 		(uuid "c7919b64-a509-41b8-bf1b-5986de5f1deb")
 	)
 	(junction
-		(at 102.87 167.64)
+		(at 106.68 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7a4bf2a-e5dc-4f34-9770-ab8721d98775")
@@ -2946,7 +2983,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 154.94) (xy 102.87 154.94)
+			(xy 91.44 152.4) (xy 106.68 152.4)
 		)
 		(stroke
 			(width 0)
@@ -2956,7 +2993,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 166.37) (xy 102.87 167.64)
+			(xy 106.68 163.83) (xy 106.68 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2986,7 +3023,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 160.02) (xy 54.61 160.02)
+			(xy 57.15 157.48) (xy 58.42 157.48)
 		)
 		(stroke
 			(width 0)
@@ -3016,7 +3053,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 148.59) (xy 68.58 148.59)
+			(xy 69.85 146.05) (xy 72.39 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3126,7 +3163,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 154.94) (xy 54.61 154.94)
+			(xy 57.15 152.4) (xy 58.42 152.4)
 		)
 		(stroke
 			(width 0)
@@ -3296,7 +3333,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 154.94) (xy 102.87 158.75)
+			(xy 106.68 152.4) (xy 106.68 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3366,7 +3403,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 167.64) (xy 102.87 168.91)
+			(xy 106.68 165.1) (xy 106.68 166.37)
 		)
 		(stroke
 			(width 0)
@@ -3416,7 +3453,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 152.4) (xy 72.39 152.4)
+			(xy 72.39 149.86) (xy 76.2 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3516,7 +3553,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 148.59) (xy 68.58 152.4)
+			(xy 72.39 146.05) (xy 72.39 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3616,7 +3653,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 157.48) (xy 72.39 157.48)
+			(xy 73.66 154.94) (xy 76.2 154.94)
 		)
 		(stroke
 			(width 0)
@@ -3716,7 +3753,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 176.53) (xy 102.87 179.07)
+			(xy 106.68 173.99) (xy 106.68 176.53)
 		)
 		(stroke
 			(width 0)
@@ -3786,7 +3823,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 167.64) (xy 115.57 167.64)
+			(xy 106.68 165.1) (xy 119.38 165.1)
 		)
 		(stroke
 			(width 0)
@@ -3805,7 +3842,7 @@
 		(uuid "fa660429-bd4f-4519-b827-1c9b35f96675")
 	)
 	(label "Green Pot"
-		(at 53.34 160.02 180)
+		(at 57.15 157.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3825,7 +3862,7 @@
 		(uuid "7981c7b3-1043-486d-8c05-a000e5b7a571")
 	)
 	(label "Green Oscillator"
-		(at 53.34 154.94 180)
+		(at 57.15 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3846,7 +3883,7 @@
 	)
 	(hierarchical_label "Triangle Wave"
 		(shape input)
-		(at 66.04 148.59 180)
+		(at 69.85 146.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3857,7 +3894,7 @@
 	)
 	(hierarchical_label "Green Control"
 		(shape input)
-		(at 115.57 167.64 0)
+		(at 119.38 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4713,7 +4750,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 102.87 172.72 180)
+		(at 106.68 170.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4723,7 +4760,7 @@
 		(dnp no)
 		(uuid "43957af9-b6a8-4955-9691-db18a1b803d0")
 		(property "Reference" "R56"
-			(at 107.95 171.45 0)
+			(at 111.76 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4733,7 +4770,7 @@
 			)
 		)
 		(property "Value" "9.53k"
-			(at 107.95 173.99 0)
+			(at 111.76 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4743,7 +4780,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 104.648 172.72 90)
+			(at 108.458 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4754,7 +4791,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/susumu/RR1220P-9531-D-M/432577?s=N4IgjCBcoExaBjKAzAhgGwM4FMA0IB7KAbXABYAGANjJAF18AHAFyhAGVmAnASwDsA5iAC%2B%2BMFXggkkNFjyESIAMwBOJTBX0mrSB278ho8CoAcm6FJQYc%2BIpFIV6RmBRMBWSdNk2F9kCoA6NyUAAgBrAHkACwBbTC0QFjYAVT4eZgjkAFlsVEwAVy5sEXwAWjgLaW58%2BTtSDzojUvNEKGraxQhGowkLHgATNlKwCghtNhB8ZgBPRmLdPKRhYSA"
-			(at 102.87 172.72 0)
+			(at 106.68 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4765,7 +4802,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 102.87 172.72 0)
+			(at 106.68 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5361,7 +5398,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 102.87 162.56 180)
+		(at 106.68 160.02 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5371,7 +5408,7 @@
 		(dnp no)
 		(uuid "7a53e925-d85d-4ee5-b75e-ccff96245a70")
 		(property "Reference" "R55"
-			(at 107.95 161.29 0)
+			(at 111.76 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5381,7 +5418,7 @@
 			)
 		)
 		(property "Value" "22.1k"
-			(at 107.95 163.83 0)
+			(at 111.76 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5391,7 +5428,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 104.648 162.56 90)
+			(at 108.458 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5402,7 +5439,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/susumu/RR1220P-2212-D-M/432586?s=N4IgjCBcoExaBjKAzAhgGwM4FMA0IB7KAbXABYAGANjJAF18AHAFyhAGVmAnASwDsA5iAC%2B%2BMFXggkkNFjyESIAMwBOJTBX0mrSB278ho8CoAcm6FJQYc%2BIpFIV6RmBRMBWSdNk2F9kDBgAOjAAAgBrAHkACwBbTC0QFjYAVT4eZgjkAFlsVEwAVy5sEXwAWjgLaW58%2BTtSDzojUvNEKGraxQhGowkLHgATNlKwCghtNhB8ZgBPRmLdPKRhYSA"
-			(at 102.87 162.56 0)
+			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5413,7 +5450,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 102.87 162.56 0)
+			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5677,7 +5714,7 @@
 	)
 	(symbol
 		(lib_id "SLW-129956-4A-RA-N-D:SLW-129956-4A-RA-N-D")
-		(at 62.23 157.48 180)
+		(at 66.04 154.94 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5687,7 +5724,7 @@
 		(dnp no)
 		(uuid "8c9bd049-fa34-42e0-9478-740f4cb7e681")
 		(property "Reference" "S3"
-			(at 62.23 160.02 0)
+			(at 66.04 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5697,7 +5734,7 @@
 			)
 		)
 		(property "Value" "SLW-129956-4A-RA-N-D"
-			(at 62.23 162.56 0)
+			(at 66.04 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5707,7 +5744,7 @@
 			)
 		)
 		(property "Footprint" "SLW_129956_4A_RA_N_D:SW_SLW-129956-4A-RA-N-D"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5719,7 +5756,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/SLW-129956-4A-RA-N-D/24399223?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwUBMVIhFYYcdEzr7ArCALqEADgBcoIAMoiATgEsAdgHMQAX0JgAzI2ggUkDDgLEylKjzgwA7AOFjIkmQuVrwcABwIdeg3kIlI5Iz8LgC0dIi6UDIArkb%2B5HzBhCGeyFHSsX4mEMEuMBGyACbiIWBUnCCi4kwgIgCeQrji6NgoKipAA"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5731,7 +5768,7 @@
 			)
 		)
 		(property "Description" "12.9 x 9 x 5.6 mm, 4 mm Raised Slide Actuator, Right Angle, Through Hole, Slide Switch"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5743,7 +5780,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SLW-129956-4A-RA-N-D_Same_Sky.pdf"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5755,7 +5792,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Same Sky"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5767,7 +5804,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "6.3mm"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5779,7 +5816,7 @@
 			)
 		)
 		(property "MPN" "SLW-129956-4A-RA-N-D"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5791,7 +5828,7 @@
 			)
 		)
 		(property "PARTREV" "1.01"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5803,7 +5840,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/SLW-129956-4A-RA-N-D/Same+Sky/view-part/"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5815,7 +5852,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 62.23 157.48 0)
+			(at 66.04 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6099,7 +6136,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 102.87 179.07 0)
+		(at 106.68 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6109,7 +6146,7 @@
 		(dnp no)
 		(uuid "a9fbb60b-a08d-4fc9-99c7-ea480fd37068")
 		(property "Reference" "#PWR060"
-			(at 102.87 185.42 0)
+			(at 106.68 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6120,7 +6157,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 102.87 182.88 0)
+			(at 106.68 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6130,7 +6167,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 179.07 0)
+			(at 106.68 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6141,7 +6178,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 179.07 0)
+			(at 106.68 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6152,7 +6189,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 179.07 0)
+			(at 106.68 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6257,7 +6294,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:LM358")
-		(at 80.01 154.94 0)
+		(at 83.82 152.4 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6267,7 +6304,7 @@
 		(dnp no)
 		(uuid "c0d48e34-64f3-4e68-a5a8-9810c2cd892c")
 		(property "Reference" "U5"
-			(at 85.09 157.48 0)
+			(at 88.9 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6277,7 +6314,7 @@
 			)
 		)
 		(property "Value" "LM358"
-			(at 85.09 160.02 0)
+			(at 88.9 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6287,7 +6324,7 @@
 			)
 		)
 		(property "Footprint" "LM358DGKR:DGK8_TEX"
-			(at 80.01 154.94 0)
+			(at 83.82 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6298,7 +6335,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/texas-instruments/LM358DGKR/809740"
-			(at 80.01 154.94 0)
+			(at 83.82 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6309,7 +6346,7 @@
 			)
 		)
 		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
-			(at 80.01 154.94 0)
+			(at 83.82 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
