@@ -3303,6 +3303,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.915 104.14) (xy 91.44 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61eb8a08-425f-42cc-a757-08f271aa116b")
+	)
+	(wire
+		(pts
 			(xy 44.45 100.33) (xy 46.99 100.33)
 		)
 		(stroke
@@ -3773,16 +3783,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 104.14) (xy 91.44 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f24f8d55-439a-464c-95ea-5e3c6e5e513c")
-	)
-	(wire
-		(pts
 			(xy 156.21 53.34) (xy 156.21 54.61)
 		)
 		(stroke
@@ -3902,6 +3902,85 @@
 			(justify left)
 		)
 		(uuid "abfc7e88-e65c-42e9-bf4f-f8cc96e21758")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 85.09 109.22 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "033e9cf7-dcf3-41f0-9f44-6d1a637c6428")
+		(property "Reference" "R60"
+			(at 85.725 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 85.725 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 85.09 107.442 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/susumu/RR1220P-103-D/432315?s=N4IgjCBcoExaBjKAzAhgGwM4FMA0IB7KAbXABYAGANjJAF18AHAFyhAGVmAnASwDsA5iAC%2B%2BMFXggkkNFjyESIAMwBOJTBX0mrSB278ho8CoAcm6FJQYc%2BIpFIV6RmBRMBWSdNk2F98BQACAGsAeQALAFtMLRAWNgBVPh5mEOQAWWxUTABXLmwRfABaOAtpbmz5O1IPOiNC80QocsrFCFqjCQseABM2QrAKCG02EHxmAE9GfN0spGFhIA"
+			(at 85.09 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 85.09 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4008cbf-22b1-4c0c-8f35-5b7015b47f24")
+		)
+		(pin "2"
+			(uuid "6ba1c03d-6546-41de-8109-9d8ac9deabc0")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
+					(reference "R60")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5317,6 +5396,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 81.915 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79c63f6d-f641-4d0c-a268-e73ead5939c0")
+		(property "Reference" "R59"
+			(at 85.725 98.425 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 85.725 100.965 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 80.137 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/susumu/RR1220P-103-D/432315?s=N4IgjCBcoExaBjKAzAhgGwM4FMA0IB7KAbXABYAGANjJAF18AHAFyhAGVmAnASwDsA5iAC%2B%2BMFXggkkNFjyESIAMwBOJTBX0mrSB278ho8CoAcm6FJQYc%2BIpFIV6RmBRMBWSdNk2F98BQACAGsAeQALAFtMLRAWNgBVPh5mEOQAWWxUTABXLmwRfABaOAtpbmz5O1IPOiNC80QocsrFCFqjCQseABM2QrAKCG02EHxmAE9GfN0spGFhIA"
+			(at 81.915 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 81.915 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf3f6ba9-00c6-4ef0-8b55-3a2e5a2aa39f")
+		)
+		(pin "2"
+			(uuid "19cb165e-2c2f-4434-bb51-4df17a865a2f")
+		)
+		(instances
+			(project "glowing_image_led_board"
+				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
+					(reference "R59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 48.26 45.72 0)
 		(unit 1)
@@ -5787,7 +5945,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 86.36 104.14 0)
+		(at 81.915 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5795,10 +5953,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a454dbe8-fc58-44ea-b906-455de2066dca")
 		(property "Reference" "#PWR043"
-			(at 86.36 107.95 0)
+			(at 81.915 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5809,7 +5966,7 @@
 			)
 		)
 		(property "Value" "15V"
-			(at 86.36 99.06 0)
+			(at 84.455 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5819,7 +5976,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 104.14 0)
+			(at 81.915 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5830,7 +5987,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 104.14 0)
+			(at 81.915 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5841,7 +5998,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 86.36 104.14 0)
+			(at 81.915 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6760,85 +6917,6 @@
 			(project "glowing_image_led_board"
 				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
 					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 85.09 109.22 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f2d45c6a-051d-4ca0-8be1-d02ba7960306")
-		(property "Reference" "R30"
-			(at 85.09 114.3 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "20k"
-			(at 85.09 111.76 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 85.09 107.442 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/susumu/RR1220P-203-D/432322?s=N4IgjCBcoExaBjKAzAhgGwM4FMA0IB7KAbXABYAGANjJAF18AHAFyhAGVmAnASwDsA5iAC%2B%2BMFXggkkNFjyESIAMwBOJTBX0mrSB278ho8CoAcm6FJQYc%2BIpFIV6RmBRMBWSdNk2F9kC4ACAGsAeQALAFtMLRAWNgBVPh5mEOQAWWxUTABXLmwRfABaOAtpbmz5O1IPOiNC80QocsrFCFqjCQseABM2QrAKCG02EHxmAE9GfN0spGFhIA"
-			(at 85.09 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 85.09 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2d9d44f0-0fea-44e9-a90b-65394a6cd582")
-		)
-		(pin "2"
-			(uuid "f3ada3e4-854f-47b8-85e2-07d945f34550")
-		)
-		(instances
-			(project "glowing_image_led_board"
-				(path "/def2acdf-abb8-4069-a6e9-c532c2ad6062/262f2dc8-9cf6-489d-bcd3-79f874545488"
-					(reference "R30")
 					(unit 1)
 				)
 			)
